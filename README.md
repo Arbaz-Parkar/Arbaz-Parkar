@@ -5,7 +5,7 @@
 <h1 align="center">Hi, I'm Arbaz Parkar</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=19&pause=1000&color=9B8CFF&center=true&vCenter=true&width=820&height=45&lines=AI%2FML+Engineer+%40+Ubisoft;Building+intelligent+systems;Exploring+RAG%2C+LLMs+%26+Machine+Learning;Connecting+AI%2FML+with+Game+AI" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=19&pause=1000&color=9B8CFF&center=true&vCenter=true&width=820&height=45&lines=Building+intelligent+systems;Exploring+RAG%2C+LLMs+%26+Machine+Learning;Connecting+AI%2FML+with+Game+AI" alt="Typing SVG" />
 </p>
 
 <p align="center">
